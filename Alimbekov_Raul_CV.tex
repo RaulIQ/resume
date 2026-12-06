@@ -146,7 +146,7 @@
 \AtBeginEnvironment{itemize}{\small}
 
 %% Set the left/right column width ratio.
-\columnratio{0.63}
+\columnratio{0.605}
 
 % Start a 2-column paracol. Both the left and right columns will automatically
 % break across pages if things get too long.
@@ -157,9 +157,9 @@
   \cvevent{Программист встраиваемых систем}{ЮВС Авиа (концерн «Калашников») · Сентябрь 2025 — настоящее время}{}{}
 
   \begin{itemize}
-    \item \textbf{Система управления батареей (BMS).} Разработал прошивку умной батареи для дрона на ESP32-C3 с \textbf{FreeRTOS}. Реализовал мониторинг и индикацию состояния батареи по данным BQ40Z50, управление зарядом через BQ25792 и обмен данными с полётным контроллером по общей шине \textbf{I²C} в режиме \textbf{multi-master}. Участвовал в \textbf{bring-up} собственных плат и настройке BQ40Z50 в bqStudio.
-    \item \textbf{Связь дрона с наземной станцией.} Реализовал ППРЧ на Embedded Linux (Raspberry Pi, wfb-ng, RTL8812EU). Система выполняла 10 переключений в секунду по 42 каналам, а расхождение часов узлов было менее 1 мс благодаря Chrony.
     \item \textbf{Навигация дрона без GPS.} Проверяю алгоритмы навигации, в том числе оценку положения по данным камеры и IMU с помощью визуально-\allowbreak инерциальной одометрии (VIO). Тестирую алгоритмы и работу датчиков на симуляционном стенде с \textbf{Gazebo, SITL~и~ROS~2}.
+    \item \textbf{Система управления батареей (BMS).} Разработал прошивку умной батареи для дрона на ESP32-C3 с \textbf{FreeRTOS}. Реализовал мониторинг и индикацию состояния батареи по данным BQ40Z50, управление зарядом через BQ25792 и обмен данными с полётным контроллером по общей шине \textbf{I²C} в режиме \textbf{multi-master}. Участвовал в \textbf{bring-up} собственных плат и настройке BQ40Z50 в bqStudio.
+    \item \textbf{Связь дрона с наземной станцией.} Реализовал ППРЧ на \newline Embedded Linux (Raspberry Pi, wfb-ng, RTL8812EU). Система выполняла 10 переключений в секунду по 42 каналам, а расхождение часов узлов было менее 1 мс благодаря Chrony.
     \item Реализовал \textbf{Bidirectional DSHOT} на \textbf{C} для STM32F7: чтение оборотов моторов без отдельного датчика. \newline \github{RaulIQ/bit-banging-bidir-dshot}
   \end{itemize}
 
@@ -177,6 +177,7 @@
     \item Захват сигнала таймера через DMA, например для DShot (принят): \newline \github{embassy-rs/embassy/pull/4726}
   \end{itemize}
 
+  \medskip
   \cvevent{Контрибьютор open-source библиотек}{}{}{}
   \github{wboayue/fusion-ahrs} \github{sulami/dshot-frame} \newline \github{jettify/uf-ahrs}
 
@@ -185,13 +186,13 @@
 
   \cvsection{Проекты}
 
-  \cvevent{mik32-rs}{Первая поддержка Rust для RISC-V микроконтроллера MIK32 «Амур»: bring-up по документации, runtime, PAC и HAL}{}{}
-  \github{mik32-rs/mik32-rt} \newline \github{mik32-rs/mik32v2-pac} \newline \github{mik32-rs/mik32-hal}
+  \cvevent{RoboCell}{Симуляция TurtleBot3 в MuJoCo: слежение за движущейся целью по метке ArUco, объезд препятствий и возврат к старту по построенной карте. \textbf{ROS 2}, Nav2/MPPI, RTAB-Map, OpenCV.}{}{}
+  \github{RaulIQ/robocell}
 
   \medskip
 
-  \cvevent{RoboCell}{Симуляция TurtleBot3 в MuJoCo: слежение за движущейся целью по метке ArUco, объезд препятствий и возврат к старту по построенной карте. \textbf{ROS 2}, Nav2/MPPI, RTAB-Map, OpenCV.}{}{}
-  \github{RaulIQ/robocell}
+  \cvevent{mik32-rs}{Первая поддержка Rust для RISC-V микроконтроллера MIK32 «Амур»: bring-up по документации, runtime, PAC и HAL}{}{}
+  \github{mik32-rs/mik32-rt} \newline \github{mik32-rs/mik32v2-pac} \newline \github{mik32-rs/mik32-hal}
 
   \medskip
 
@@ -207,6 +208,7 @@
   \textbf{Платформы:} \cvtag{ESP32} \cvtag{STM32} \cvtag{RPi} \\
   \textbf{Периферия:} \cvtag{DMA} \cvtag{таймеры} \newline \cvtag{прерывания} \\
   \textbf{Среды выполнения:} \cvtag{FreeRTOS} \newline \cvtag{Bare-metal} \cvtag{Embedded Linux} \newline \cvtag{Embassy} \cvtag{ROS 2} \\
+  \textbf{Симуляторы:} \cvtag{Gazebo} \cvtag{MuJoCo} \\
   \textbf{Интерфейсы:} \newline \cvtag{I2C/UART/SPI} \cvtag{SBUS/DSHOT} \\
   \textbf{Отладка:} \cvtag{GDB} \cvtag{OpenOCD} \newline \cvtag{JTAG/SWD} \cvtag{осциллограф} \newline \cvtag{лог. анализатор}
 
